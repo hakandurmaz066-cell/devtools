@@ -1,0 +1,4 @@
+// Example usage
+import { helper } from 'your-package-name';
+
+const result = helper(input);
